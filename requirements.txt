@@ -1,0 +1,4 @@
+pymupdf          # PDF: link deletion, text search, redaction
+beautifulsoup4   # EPUB: XHTML surgery
+lxml             # OPF/NCX parsing
+
